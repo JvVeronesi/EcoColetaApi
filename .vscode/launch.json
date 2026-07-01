@@ -1,0 +1,23 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "EcoColetaApi",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build EcoColetaApi",
+      "program": "${workspaceFolder}/src/EcoColetaApi/bin/Debug/net8.0/EcoColetaApi.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/src/EcoColetaApi",
+      "stopAtEntry": false,
+      "serverReadyAction": {
+        "action": "openExternally",
+        "pattern": "\\bNow listening on:\\s+(http://\\S+)",
+        "uriFormat": "%s/swagger"
+      },
+      "env": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      }
+    }
+  ]
+}
